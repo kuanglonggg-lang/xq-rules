@@ -2,7 +2,7 @@
   "_comment": "小球滚球修复 —— 字段映射规则（可在线更新，无需换 exe）",
   "_version": 3,
   "_updated": "2026-12-06",
-  "_update_url": "https://raw.githubusercontent.com/617525180/-/main/rules.json",
+  "_update_url": "https://raw.githubusercontent.com/kuanglonggg-lang/xq-rules/main/rules.json",
   "_source": "从 小球核心.exe 二进制解密得到 initializerAuthentication/_PredicateAuthentication 数组",
   "_note": [
     "软件 MapHelper 直接从 game 节点读赔率字段构造 WPriceItem",
@@ -40,3 +40,4 @@
   "container": "ec",
   "game": "game"
 }
+
