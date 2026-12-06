@@ -1,4 +1,10 @@
-@echo off
+﻿@echo off
+if not "%~1"=="quiet" (
+  "%~f0" quiet > "%~dp0check.txt" 2>&1
+  type "%~dp0check.txt"
+  pause
+  exit /b
+)
 chcp 65001 >nul
 setlocal enabledelayedexpansion
 
