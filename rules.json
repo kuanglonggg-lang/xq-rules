@@ -1,0 +1,42 @@
+{
+  "_comment": "小球滚球修复 —— 字段映射规则（可在线更新，无需换 exe）",
+  "_version": 3,
+  "_updated": "2026-12-06",
+  "_update_url": "https://raw.githubusercontent.com/617525180/-/main/rules.json",
+  "_source": "从 小球核心.exe 二进制解密得到 initializerAuthentication/_PredicateAuthentication 数组",
+  "_note": [
+    "软件 MapHelper 直接从 game 节点读赔率字段构造 WPriceItem",
+    "JSON 里这些字段在 PLAYS.<节点> 下，必须提升到 game 层",
+    "promote 格式: [来源节点, 来源字段, 目标字段]"
+  ],
+  "promote": [
+    ["OU", "RATIO_ROUO", "RATIO_ROUO"],
+    ["OU", "IOR_ROUC", "IOR_ROUC"],
+    ["OU", "IOR_ROUH", "IOR_ROUH"],
+    ["OU", "RATIO_ROUO", "RATIO_OUO"],
+    ["OU", "IOR_ROUC", "IOR_OUC"],
+    ["OU", "IOR_ROUH", "IOR_OUH"],
+    ["R", "RATIO_RE", "RATIO_RE"],
+    ["R", "IOR_REC", "IOR_REC"],
+    ["R", "IOR_REH", "IOR_REH"],
+    ["R", "RATIO_RE", "RATIO_R"],
+    ["R", "IOR_REC", "IOR_RC"],
+    ["R", "IOR_REH", "IOR_RH"],
+    ["HOU", "RATIO_HROUO", "RATIO_HROUO"],
+    ["HOU", "IOR_HROUC", "IOR_HROUC"],
+    ["HOU", "IOR_HROUH", "IOR_HROUH"],
+    ["HOU", "RATIO_HROUO", "RATIO_HOUO"],
+    ["HOU", "IOR_HROUC", "IOR_HOUC"],
+    ["HOU", "IOR_HROUH", "IOR_HOUH"],
+    ["HR", "RATIO_HRE", "RATIO_HRE"],
+    ["HR", "IOR_HREC", "IOR_HREC"],
+    ["HR", "IOR_HREH", "IOR_HREH"],
+    ["HR", "RATIO_HRE", "RATIO_HR"],
+    ["HR", "IOR_HREC", "IOR_HRC"],
+    ["HR", "IOR_HREH", "IOR_HRH"]
+  ],
+  "skip_leagues": ["3x3", "电竞", "加时", "分钟", "mins)"],
+  "root": "serverresponse",
+  "container": "ec",
+  "game": "game"
+}
