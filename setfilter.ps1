@@ -1,4 +1,4 @@
-# 修复盘口筛选值
+﻿# 修复盘口筛选值
 # 用 Unicode 转义避免编码问题
 
 $p = Join-Path $env:LOCALAPPDATA 'XiaoQiu\配置.ini'
