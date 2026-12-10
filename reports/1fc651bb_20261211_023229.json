@@ -1,0 +1,62 @@
+{
+  "time": "2026-12-11 02:32:24",
+  "version": "v4",
+  "pid": 4988,
+  "os": "Windows-2012ServerR2-6.3.9600-SP0",
+  "python": "3.13.14",
+  "stats": {
+    "start_time": "2026-12-11 02:15:59",
+    "convert_ok": 0,
+    "convert_fail": 0,
+    "tls_fail": 0,
+    "upstream_fail": 0,
+    "handle_error": 0,
+    "last_convert_time": null,
+    "last_error": "",
+    "uptime_sec": 985
+  },
+  "port": 18888,
+  "port_ok": true,
+  "port_candidates": {
+    "18888": true,
+    "28888": false,
+    "38888": false,
+    "48888": false,
+    "58888": false,
+    "16888": false,
+    "26888": false,
+    "19999": false
+  },
+  "ca_exists": true,
+  "ca_installed": true,
+  "app_config_found": 1,
+  "app_config_port": 18888,
+  "app_running": false,
+  "ini": {
+    "比分总和": "1,2,3",
+    "AUser": "kk3***",
+    "qcBeginTime": "50",
+    "qcEndTime": "82",
+    "qcMin水位": "0.76",
+    "qcMax水位": "1.05",
+    "xq投注金额": "100",
+    "盘口筛选值": "2,1.5,1.5/2,4.5,4.5/5",
+    "盘口筛选模式": "1",
+    "Host": "https://hga050.com"
+  },
+  "rules_version": 3,
+  "rules_promote": 24,
+  "log_tail": [
+    "[02:15:57] 规则已加载: v3 (24 条映射)",
+    "[02:15:57] 规则已更新: v3",
+    "[02:15:57] 规则更新成功: 已更新到 v3",
+    "[02:15:59] 已配置(端口18888): 小球核心.exe.config",
+    "[02:22:13] 健康检查异常(1次): 小球核心.exe 没有运行; 运行 369 秒还没有成功转换过任何数据",
+    "[02:27:21] 健康检查异常(2次): 小球核心.exe 没有运行; 运行 677 秒还没有成功转换过任何数据"
+  ],
+  "issues": [
+    "小球核心.exe 没有运行",
+    "运行 985 秒还没有成功转换过任何数据"
+  ],
+  "has_issue": true
+}
