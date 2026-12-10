@@ -1,0 +1,71 @@
+{
+  "time": "2026-12-10 13:18:18",
+  "version": "v4",
+  "pid": 2752,
+  "os": "Windows-2012ServerR2-6.3.9600-SP0",
+  "python": "3.13.14",
+  "stats": {
+    "start_time": "2026-12-10 13:01:55",
+    "convert_ok": 0,
+    "convert_fail": 0,
+    "tls_fail": 0,
+    "upstream_fail": 0,
+    "handle_error": 0,
+    "last_convert_time": null,
+    "last_error": "",
+    "uptime_sec": 983
+  },
+  "port": 18888,
+  "port_ok": true,
+  "port_candidates": {
+    "18888": true,
+    "28888": false,
+    "38888": false,
+    "48888": false,
+    "58888": false,
+    "16888": false,
+    "26888": false,
+    "19999": false
+  },
+  "ca_exists": true,
+  "ca_installed": true,
+  "app_config_found": 1,
+  "app_config_port": 18888,
+  "app_running": true,
+  "ini": {
+    "比分总和": "1,2,3,4,5,6,7,8,9,10",
+    "AUser": "kk3***",
+    "qcBeginTime": "45",
+    "qcEndTime": "90",
+    "qcMin水位": "0.5",
+    "qcMax水位": "1.5",
+    "xq投注金额": "100",
+    "盘口筛选值": "2,1.5,1.5/2,4.5,4.5/5",
+    "盘口筛选模式": "1",
+    "Host": "https://hga050.com"
+  },
+  "rules_version": 3,
+  "rules_promote": 24,
+  "log_tail": [
+    "[13:01:53] 规则已加载: v3 (24 条映射)",
+    "[13:01:53] 规则已更新: v3",
+    "[13:01:53] 规则更新成功: 已更新到 v3",
+    "[13:01:55] 已配置(端口18888): 小球核心.exe.config",
+    "[13:03:19] [REQ] POST / HTTP/1.1 | detection=Y",
+    "[13:08:08] 健康检查异常(1次): 运行 368 秒还没有成功转换过任何数据",
+    "[13:13:15] 健康检查异常(2次): 运行 675 秒还没有成功转换过任何数据",
+    "[13:14:05] [REQ] POST / HTTP/1.1 | detection=Y",
+    "[13:14:08] [REQ] POST /transform.php?ver=91143f96076f79f0ec1deeacf199e9eb_1796877976811 HTTP/1.1 | p=chk_login&langx=zh-cn&ver=91143f96076f79f0ec1deeacf199e9eb_1796877976811&username=kk3920a&password_hex=41613131313232323f&app=N&auto=DIACCI&blackbox=&userAgent=TW96aWxsYS81LjAgKFdpbmRvd3MgTlQgMTAuMDsgV2luNjQ7IHg2NCkgQXBwbGVXZWJLaXQvNTM3LjM2IChLSFRNTCwgbGlrZSBHZWNrbykgQ2hyb21lLzEwNi4wLjUyNDkuMTE5IFNhZmFyaS81MzcuMzY=",
+    "[13:14:59] [REQ] POST / HTTP/1.1 | detection=Y",
+    "[13:15:00] [REQ] POST /transform.php?ver=91143f96076f79f0ec1deeacf199e9eb_1796877976811 HTTP/1.1 | p=chk_login&langx=zh-cn&ver=91143f96076f79f0ec1deeacf199e9eb_1796877976811&username=kk3920a&password_hex=41613131313232323f&app=N&auto=DIACCI&blackbox=&userAgent=TW96aWxsYS81LjAgKFdpbmRvd3MgTlQgMTAuMDsgV2luNjQ7IHg2NCkgQXBwbGVXZWJLaXQvNTM3LjM2IChLSFRNTCwgbGlrZSBHZWNrbykgQ2hyb21lLzEwNi4wLjUyNDkuMTE5IFNhZmFyaS81MzcuMzY=",
+    "[13:17:01] [REQ] POST / HTTP/1.1 | detection=Y",
+    "[13:17:01] [REQ] POST /transform.php?ver=91143f96076f79f0ec1deeacf199e9eb_1796877976811 HTTP/1.1 | p=chk_login&langx=zh-cn&ver=91143f96076f79f0ec1deeacf199e9eb_1796877976811&username=kk3920a&password_hex=41613131313232323f&app=N&auto=DIACCI&blackbox=&userAgent=TW96aWxsYS81LjAgKFdpbmRvd3MgTlQgMTAuMDsgV2luNjQ7IHg2NCkgQXBwbGVXZWJLaXQvNTM3LjM2IChLSFRNTCwgbGlrZSBHZWNrbykgQ2hyb21lLzEwNi4wLjUyNDkuMTE5IFNhZmFyaS81MzcuMzY=",
+    "[13:17:31] [REQ] POST / HTTP/1.1 | detection=Y",
+    "[13:17:50] [REQ] POST /transform.php?ver=91143f96076f79f0ec1deeacf199e9eb_1796877976811 HTTP/1.1 | p=chk_login&langx=zh-cn&ver=91143f96076f79f0ec1deeacf199e9eb_1796877976811&username=kk3920a&password_hex=41613131313232323f&app=N&auto=DIACCI&blackbox=&userAgent=TW96aWxsYS81LjAgKFdpbmRvd3MgTlQgMTAuMDsgV2luNjQ7IHg2NCkgQXBwbGVXZWJLaXQvNTM3LjM2IChLSFRNTCwgbGlrZSBHZWNrbykgQ2hyb21lLzEwNi4wLjUyNDkuMTE5IFNhZmFyaS81MzcuMzY=",
+    "[13:18:02] [REQ] POST / HTTP/1.1 | detection=Y"
+  ],
+  "issues": [
+    "运行 983 秒还没有成功转换过任何数据"
+  ],
+  "has_issue": true
+}
